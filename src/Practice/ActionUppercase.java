@@ -29,6 +29,7 @@ public class ActionUppercase {
 	    a.moveToElement(text).click().keyDown(Keys.SHIFT).sendKeys("aslam").build().perform();
 	    File src= ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
 	    FileUtils.copyFile(src, new File("E:\\Automation\\ss\\text2.jpg"));
+	    System.out.println("Jenkins test");
 
 	}
 
