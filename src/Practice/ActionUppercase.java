@@ -30,6 +30,7 @@ public class ActionUppercase {
 	    File src= ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
 	    FileUtils.copyFile(src, new File("E:\\Automation\\ss\\text2.jpg"));
 	    System.out.println("Jenkins test");
+	    System.out.println("Jenkins test again");
 
 	}
 
